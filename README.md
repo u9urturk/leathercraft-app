@@ -1,69 +1,52 @@
-# React + TypeScript + Vite
+# Hasim Leather Wallet App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+Hasim Leather Wallet App is a modern e-commerce platform showcasing handcrafted leather products. The application is designed with a focus on aesthetics, functionality, and responsiveness, providing users with an exceptional shopping experience.
 
-Currently, two official plugins are available:
+## Features
+- **Handcrafted Leather Products**: Explore a collection of premium leather wallets, bags, and accessories.
+- **Responsive Design**: Optimized for all devices, ensuring a seamless experience.
+- **Customizable Filters**: Filter products by categories like wallets, bags, and accessories.
+- **Interactive Navigation**: Smooth scrolling and modern navigation.
+- **Contact Form**: Reach out for custom designs or inquiries.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Technologies Used
+- **React**: Frontend framework for building user interfaces.
+- **TypeScript**: Ensures type safety and better code quality.
+- **Tailwind CSS**: Utility-first CSS framework for styling.
+- **Vite**: Fast build tool for modern web projects.
+- **Lucide React**: Icon library for UI elements.
+- **React Router DOM**: Client-side routing.
 
-## Expanding the ESLint configuration
+## Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/username/hasim-leather-wallet-app.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd hasim-leather-wallet-app
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Deployment
+To deploy the application on Netlify:
+1. Build the project:
+   ```bash
+   npm run build
+   ```
+2. Upload the `dist` folder to Netlify.
+3. Ensure the `_redirects` file is included for proper routing.
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## License
+This project is licensed under the MIT License.
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Contact
+For inquiries or custom design requests, please contact us via the contact form in the application.
